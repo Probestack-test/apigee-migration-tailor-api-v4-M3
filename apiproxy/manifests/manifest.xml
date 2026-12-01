@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<Manifest name="manifest">
+    <Policies>
+        <VersionInfo resourceName="GetRequestParams" version="SHA-512:a783197729a51fb9fb981e2401e38da9a3f207d8e6f57cf48e7b5e589e2b3dc86d8b1d97d89e32ecea7124f7fe5625aa3c8407b7c07d5ece3a3de6fbae7347d5"/>
+        <VersionInfo resourceName="KVM.TargetServer" version="SHA-512:b91df0bb4695ad7afc26a400220f0a59ad24ebb9736f791672f25d3d9b37967a71b652c1ddd966f0adbbf6cd9031c8733a5e434cab51f26b2d39e3fc94103a05"/>
+        <VersionInfo resourceName="verify-api-key" version="SHA-512:f50bda3fb8004531dbaf802e042ee6575c40cec7a979962b81ec38c7de9f78de308e704faa3afa45d17fde1126c1f057a062b64f687c073478c70f0241e155e5"/>
+    </Policies>
+    <ProxyEndpoints>
+        <VersionInfo resourceName="default" version="SHA-512:13496f4bcbe172968a9214f7044c24e7eafb5c70fd8af438494e2527b8d17a30c8b4d976830aa0ae53d9dc96c6ad6fca147bd6d62c5f4f749454dc351b878dd1"/>
+    </ProxyEndpoints>
+    <Resources/>
+    <SharedFlows/>
+    <TargetEndpoints>
+        <VersionInfo resourceName="default" version="SHA-512:c75a8d8cf5d8fcf793d5fcb950386fc11428f82af31a022b4338ddce49beb978997dd788cfac14dccac85a5a95a49fe4a5f37ddae32b26467bbf345294c2e4e6"/>
+    </TargetEndpoints>
+</Manifest>

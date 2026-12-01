@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<APIProxy revision="2" name="apigee-migration-tailor-api-v4">
+    <Basepaths>/apigee-migration-tailor-api-v4</Basepaths>
+    <ConfigurationVersion majorVersion="4" minorVersion="0"/>
+    <CreatedAt>1775913907134</CreatedAt>
+    <CreatedBy>prakat@financialdataexchange.org</CreatedBy>
+    <Description></Description>
+    <DisplayName>apigee-migration-tailor-api-v4</DisplayName>
+    <LastModifiedAt>1777914672022</LastModifiedAt>
+    <LastModifiedBy>prakat@financialdataexchange.org</LastModifiedBy>
+    <ManifestVersion>SHA-512:4174d26691b593ba4984dadbd4c8e11facd223603fdaedc6e6d02251240cfb015ff1f556865180eeaa0f91e8a4e9ba1a351ad4edd59c05669a7e6d990112fbd0:eu-west-1</ManifestVersion>
+    <Policies>
+        <Policy>GetRequestParams</Policy>
+        <Policy>KVM.TargetServer</Policy>
+        <Policy>verify-api-key</Policy>
+    </Policies>
+    <ProxyEndpoints>
+        <ProxyEndpoint>default</ProxyEndpoint>
+    </ProxyEndpoints>
+    <Resources/>
+    <Spec></Spec>
+    <TargetServers/>
+    <TargetEndpoints>
+        <TargetEndpoint>default</TargetEndpoint>
+    </TargetEndpoints>
+</APIProxy>
